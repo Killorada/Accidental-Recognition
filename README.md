@@ -20,10 +20,10 @@ https://www-intuidoc.irisa.fr/en/choi\_accidentals/
 pip install -r requirements.txt
 ```
 
-Открыть `Accidentals\_somatum.ipynb` в Google Colab.
+Открыть `Accidentals_somatum.ipynb` в Google Colab.
 
 ## Структура
 
-* `choi\_accidentals\_baseline.ipynb` — основной ноутбук
+* `Accidentals_somatum.ipynb` — основной ноутбук
 * `presentation/` — презентация для защиты
 
